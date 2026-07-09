@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Practice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100">
+    <header class=" sticky top-0 z-40 bg-white  shadow-lg ">
+        <div class="max-w-7xl p-5 flex mx-auto justify-between items-center">
+            <h1 class="text-blue-500 text-4xl font-bold ">ShopZone</h1>
+            <nav class="flex gap-8">
+                <a href="">Home</a>
+                <a href="">Products</a>
+                <a href="">About</a>
+                <a href="">Contact</a>
+            </nav>
+            <div class="relative">
+                <button class="text-4xl">🛒</button>
+                <span
+                    class="absolute -top-2 -right-2 w-6 h-6 text-xs text-white flex justify-center items-center bg-red-500 rounded-full">5</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-gradient-to-r from-blue-500 to-purple-600 h-[500px] p-6 text-white">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="absolute left-16 top-1/2 -translate-y-1/2 z-10">
+            <h1 class="text-6xl text-bold mb-10">Gaming Accessories</h1>
+            <p class="text-xl font blod mb-10">Everything For Professional Gamers</p>
+            <button class="px-6 py-2 bg-red-500 rounded-lg">Shop Now</button>
+        </div>
+    </section>
+
+
+    <section class="max-w-7xl mx-auto p-6">
+        <h2 class="text-4xl font-bold mb-10">Featured Products</h2>
+        <div class="grid grid-cols-3 gap-8">
+            <div class="relative bg-white shadow-lg rounded-lg overflow-hidden">
+                <div class="absolute top-4 right-4 bg-red-500 text-white px-4 py-2 rounded-full">20% OFF </div>
+                <div class="h-72 bg-gray-300 flex justify-center items-center text-8xl">🎧</div>
+                <div class="p-5">
+                    <h2 class="text-2xl font-bold">Gaming Headset</h2>
+                    <p class="mt-3">⭐⭐⭐⭐⭐</p>
+                    <div class="flex justify-between mt-3">
+                        <span class="text-3xl font-bold">$250</span>
+                        <button class="px-6 py-2 rounded-lg text-white bg-blue-500">Buy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative bg-white shadow-lg rounded-lg overflow-hidden">
+                <div class="absolute top-4 left-4 bg-green-500 text-white px-4 py-2 rounded-full">NEW</div>
+                <div class="h-72 bg-gray-300 flex justify-center items-center text-8xl">⌨️</div>
+                <div class="p-5">
+                    <h2 class="text-2xl font-bold">Mechanical Keyboard</h2>
+                    <p class="mt-3">⭐⭐⭐⭐☆</p>
+                    <div class="flex justify-between mt-3">
+                        <span class="text-3xl font-bold">$180</span>
+                        <button class="px-6 py-2 rounded-lg text-white bg-blue-500">Buy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative bg-white shadow-lg rounded-lg overflow-hidden">
+                <div class="absolute bottom-4 right-32 bg-yellow-500 text-white px-4 py-2 rounded-full">Best Seller
+                </div>
+                <div class="h-72 bg-gray-300 flex justify-center items-center text-8xl">🖱️</div>
+                <div class="p-5">
+                    <h2 class="text-2xl font-bold">Gaming Mouse</h2>
+                    <p class="mt-3">⭐⭐⭐⭐⭐</p>
+                    <div class="flex justify-between mt-3">
+                        <span class="text-3xl font-bold">$99</span>
+                        <button class="px-6 py-2 rounded-lg text-white bg-blue-500">Buy</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto py-16 px-8">
+        <h2 class="text-2xl font-bold mb-10">Our Team</h2>
+        <div class="grid grid-cols-4 gap-8">
+            <div class="relative bg-white  shadow-lg rounded-xl p-8 flex flex-col  items-center">
+                <div class="w-32 h-32 rounded-full bg-gray-300"></div>
+                <div class="absolute top-32 right-24 w-5 h-5 bg-green-500 rounded-full border-2 border-white"></div>
+                <h3 class=" mt-5 text-xl font-bold">John</h3>
+                <p>Developer</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-8"></div>
+            <div class="bg-white rounded-xl shadow-lg p-8"></div>
+            <div class="bg-white rounded-xl shadow-lg p-8"></div>
+        </div>
+
+
+    </section>
+
+    <section class="max-w-5xl mx-auto py-20">
+        <div class="relative bg-blue-500 p-16 text-center rounded-lg text-white">
+            <h2 class="text-5xl font-bold">Subscribe</h2>
+            <p class="mt-5">Get Latest Offers</p>
+            <input class="mt-8 p-3 rounded w-96 text-black" placeholder="Email">
+            <button class="ml-3 py-3 px-6 rounded bg-red-500">Subscribe</button>
+            <button class="absolute top-5 right-5 text-3xl">✕</button>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white p-8">
+
+        <div class="max-w-7xl mx-auto flex justify-between">
+
+            <div>
+                <h2 class="text-3xl font-bold">ShopZone</h2>
+                <p>Best Gaming Store</p>
+
+            </div>
+
+            <div class="flex gap-10">
+                <div>
+                    <h3 class="font-bold">Company</h3>
+                    <p>About</p>
+                    <p>Career</p>
+                    <p>Contact</p>
+                </div>
+                <div>
+                    <h3 class="font-bold">Support</h3>
+                    <p>Help</p>
+                    <p>FAQ</p>
+                    <p>Policy</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="fixed bottom-6 right-6 w-16 h-16 rounded-full bg-blue-600 text-white text-3xl shadow-2xl">💬</button>
+</body>
+
+</html>
